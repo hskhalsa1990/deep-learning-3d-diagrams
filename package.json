@@ -1,0 +1,14 @@
+{
+  "name": "dl3d-viewer",
+  "version": "1.2.0",
+  "private": true,
+  "description": "TypeScript interactive viewer for dl3d diagrams",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
