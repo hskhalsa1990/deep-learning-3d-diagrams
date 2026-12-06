@@ -1,0 +1,4 @@
+model,accuracy,f1
+random_forest,0.932,0.9322709163346613
+numpy_deep_net,0.924,0.9266409266409267
+logistic_regression,0.708,0.7044534412955465

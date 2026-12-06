@@ -1,0 +1,8 @@
+/* Display only: CSS cannot compute a forward pass. This stylesheet lays out
+   the network as three layers with weights drawn as lines between them. */
+.net { display: flex; justify-content: space-around; align-items: center; height: 240px;
+       background: #f7f7f5; border-radius: 12px; position: relative; }
+.layer { display: flex; flex-direction: column; gap: 14px; z-index: 1; }
+.node { width: 22px; height: 22px; border-radius: 50%; background: #2b6cb0; border: 2px solid #fff; }
+.edge { position: absolute; height: 1px; background: #9aa5b1; transform-origin: left center; }
+@media (prefers-color-scheme: dark) { .net { background: #22221f; } .node { border-color: #22221f; } }
